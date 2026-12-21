@@ -14,7 +14,7 @@
     "test:e2e": "playwright install --with-deps chromium && playwright test"
   },
   "dependencies": {
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "plotly.js-dist-min": "^2.35.2",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
